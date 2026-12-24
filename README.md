@@ -1,5 +1,6 @@
 [gdp_time_series_analysis.py](https://github.com/user-attachments/files/36798232/gdp_time_series_analysis.py)
-"""美國季度 GDP 時間序列分析與預測
+"""
+美國季度 GDP 時間序列分析與預測
 
 資料期間：1947 Q1–2020 Q4（296 季）
 最終候選模型：SARIMA(0, 1, 1)(0, 1, 1, 4)
